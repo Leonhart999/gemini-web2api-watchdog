@@ -1,0 +1,11 @@
+{
+  "remoteUrl": "https://your-gemini-web2api.example.com",
+  "exePath": "gemini-web2api.exe",
+  "proxyHost": "127.0.0.1",
+  "proxyPort": 10808,
+  "proxyWaitTimeoutSec": 60,
+  "tickIntervalSec": 30,
+  "wakeJumpThresholdSec": 120,
+  "restartDelaySec": 15,
+  "maxLogBytes": 5242880
+}

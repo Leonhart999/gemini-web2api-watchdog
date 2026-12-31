@@ -1,0 +1,7 @@
+config.json
+data/
+logs/
+*.exe
+*.log
+*.pid
+backup-*/
